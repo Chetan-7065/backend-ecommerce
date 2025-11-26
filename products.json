@@ -1,0 +1,79 @@
+ [
+  {
+    "title": "iPhone 15 Pro",
+    "brand": "Apple",
+    "price": 82999,
+    "originalPrice": 99999,
+    "category": "6924915b9294215bee1d6697",
+    "rating": 4.8,
+    "inStock": true,
+    "images": [
+      "https://images.pexels.com/photos/14666001/pexels-photo-14666001.jpeg",
+      "https://images.pexels.com/photos/14666017/pexels-photo-14666017.jpeg"
+    ]
+  },
+  {
+    "title": "MacBook Pro 16-inch",
+    "brand": "Apple",
+    "price": 199999,
+    "originalPrice": 219999,
+    "category": "6924915b9294215bee1d6698",
+    "rating": 4.9,
+    "inStock": true,
+    "images": [
+      "https://images.pexels.com/photos/18105/pexels-photo.jpg",
+      "https://images.pexels.com/photos/7974/pexels-photo.jpg"
+    ]
+  },
+  {
+    "title": "Sony WH-1000XM5",
+    "brand": "Sony",
+    "price": 28999,
+    "originalPrice": 32999,
+    "category": "6924915b9294215bee1d6699",
+    "rating": 4.7,
+    "inStock": true,
+    "images": [
+      "https://images.pexels.com/photos/577769/pexels-photo-577769.jpeg",
+      "https://images.pexels.com/photos/1649771/pexels-photo-1649771.jpeg"
+    ]
+  },
+  {
+    "title": "PlayStation 5",
+    "brand": "Sony",
+    "price": 44999,
+    "originalPrice": 49999,
+    "category": "6924915b9294215bee1d669a",
+    "rating": 4.8,
+    "inStock": true,
+    "images": [
+      "https://images.pexels.com/photos/6962206/pexels-photo-6962206.jpeg"
+    ]
+  },
+  {
+    "title": "Apple Watch Series 9",
+    "brand": "Apple",
+    "price": 41999,
+    "originalPrice": 45999,
+    "category": "6924915b9294215bee1d669b",
+    "rating": 4.6,
+    "inStock": true,
+    "images": [
+      "https://images.pexels.com/photos/437037/pexels-photo-437037.jpeg",
+      "https://images.pexels.com/photos/393047/pexels-photo-393047.jpeg"
+    ]
+  },
+  {
+    "title": "Google Nest Hub",
+    "brand": "Google",
+    "price": 7999,
+    "originalPrice": 8999,
+    "category": "6924915b9294215bee1d669c",
+    "rating": 4.3,
+    "inStock": true,
+    "images": [
+      "https://images.pexels.com/photos/1772123/pexels-photo-1772123.jpeg",
+      "https://images.pexels.com/photos/2082087/pexels-photo-2082087.jpeg"
+    ]
+  }
+]

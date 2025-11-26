@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Smartphones",
+    "imgUrl": [
+      "https://images.pexels.com/photos/47261/pexels-photo-47261.jpeg",
+      "https://images.pexels.com/photos/1092644/pexels-photo-1092644.jpeg"
+    ],
+    "description": "Latest smartphones from top brands featuring advanced cameras, powerful processors, and innovative designs for seamless connectivity and productivity."
+  },
+  {
+    "title": "Laptops",
+    "imgUrl": [
+      "https://images.pexels.com/photos/18105/pexels-photo.jpg",
+      "https://images.pexels.com/photos/7974/pexels-photo.jpg"
+    ],
+    "description": "High-performance laptops for work, gaming, and creativity. From ultra-portable notebooks to powerful gaming machines and professional workstations."
+  },
+  {
+    "title": "Audio",
+    "imgUrl": [
+      "https://images.pexels.com/photos/577769/pexels-photo-577769.jpeg",
+      "https://images.pexels.com/photos/164977/pexels-photo-164977.jpeg"
+    ],
+    "description": "Premium audio equipment including wireless headphones, earbuds, speakers, and sound systems for immersive listening experiences."
+  },
+  {
+    "title": "Gaming",
+    "imgUrl": [
+      "https://images.pexels.com/photos/275033/pexels-photo-275033.jpeg",
+      "https://images.pexels.com/photos/3165335/pexels-photo-3165335.jpeg"
+    ],
+    "description": "Complete gaming ecosystem featuring consoles, gaming PCs, accessories, peripherals, and the latest games for ultimate gaming experiences."
+  },
+  {
+    "title": "Wearables",
+    "imgUrl": [
+      "https://images.pexels.com/photos/437037/pexels-photo-437037.jpeg",
+      "https://images.pexels.com/photos/1682821/pexels-photo-1682821.jpeg"
+    ],
+    "description": "Smart watches, fitness trackers, and wearable technology that monitor health, enhance productivity, and keep you connected on the go."
+  },
+  {
+    "title": "SmartHome",
+    "imgUrl": [
+      "https://images.pexels.com/photos/245208/pexels-photo-245208.jpeg",
+      "https://images.pexels.com/photos/2082087/pexels-photo-2082087.jpeg"
+    ],
+    "description": "Transform your living space with smart home devices including voice assistants, smart lighting, security systems, and automated appliances."
+  }
+]
