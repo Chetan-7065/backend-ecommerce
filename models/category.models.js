@@ -1,22 +1,27 @@
-const mongoose = require("mongoose")
+const mongoose = require("mongoose");
 
-const categorySchema = new mongoose.Schema({
+const categorySchema = new mongoose.Schema(
+  {
     title: {
       type: String,
-      required: true
-    }, 
-    imgUrl: [{
-      type: String,
       required: true,
-    }],
+    },
+    imgUrl: [
+      {
+        type: String,
+        required: true,
+      },
+    ],
     description: {
       type: String,
-      required: true
-    }
-}, {
-  timestamps: true
-})
+      required: true,
+    },
+  },
+  {
+    timestamps: true,
+  },
+);
 
-const Categories = mongoose.model("Categories", categorySchema) 
+const Categories = mongoose.model("Categories", categorySchema);
 
-module.exports = Categories
+module.exports = Categories;

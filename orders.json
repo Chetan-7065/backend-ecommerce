@@ -1,0 +1,80 @@
+[
+  {
+    "product": "69274ebbe1a3d21e6b477606",
+    "totalPrice": 249.99,
+    "quantity": 1,
+    "shippingAddress": {
+      "addressId": 501,
+      "houseNo": "Apartment 4B",
+      "buildingName": "Willow Towers",
+      "floor": "4",
+      "street": "Oak Street",
+      "area": "Greenview",
+      "city": "Austin",
+      "district": "Travis",
+      "state": "TX",
+      "country": "USA",
+      "postalCode": "73301",
+      "addressType": "Home",
+      "isPrimary": true
+    },
+    "paymentDetails": {
+      "paymentMethod": "Card",
+      "status": "Completed"
+    },
+    "orderStatus": "Processing",
+    "premiumMember": true
+  },
+  {
+    "product": "69274ebbe1a3d21e6b477607",
+    "totalPrice": 45.00,
+    "quantity": 2,
+    "shippingAddress": {
+      "addressId": 502,
+      "houseNo": "10",
+      "buildingName": "Business Park",
+      "floor": "Ground",
+      "street": "Industrial Way",
+      "area": "West End",
+      "city": "Seattle",
+      "district": "King",
+      "state": "WA",
+      "country": "USA",
+      "postalCode": "98101",
+      "addressType": "Work",
+      "isPrimary": false
+    },
+    "paymentDetails": {
+      "paymentMethod": "PayPal",
+      "status": "Pending"
+    },
+    "orderStatus": "Processing",
+    "premiumMember": false
+  },
+  {
+    "product": "69274ebbe1a3d21e6b477608",
+    "totalPrice": 89.90,
+    "quantity": 1,
+    "shippingAddress": {
+      "addressId": 503,
+      "houseNo": "742",
+      "buildingName": "N/A",
+      "floor": "1",
+      "street": "Evergreen Terrace",
+      "area": "Residential",
+      "city": "Springfield",
+      "district": "Sangamon",
+      "state": "IL",
+      "country": "USA",
+      "postalCode": "62704",
+      "addressType": "Home",
+      "isPrimary": true
+    },
+    "paymentDetails": {
+      "paymentMethod": "COD",
+      "status": "Pending"
+    },
+    "orderStatus": "Shipped",
+    "premiumMember": false
+  }
+]
